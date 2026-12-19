@@ -1,20 +1,32 @@
-html
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Pin Tool</title>
+  <title>Archive Photo Index</title>
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 680px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #222; }
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #1f2937; }
     a { color: #0969da; }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid #e5e7eb; font-size: 14px; color: #4b5563; }
   </style>
 </head>
 <body>
-  <h1>My Pin Tool</h1>
-  <p>My Pin Tool is a personal workflow utility that connects to a Pinterest account via official OAuth 2.0 to create scheduled pins, organize boards, and review basic pin metrics.</p>
-  <p>The tool only accesses data approved by the account owner during authorization and does not sell or share account data with third parties.</p>
+  <h1>Archive Photo Index</h1>
+  <p>
+    Archive Photo Index is a single-owner archival publishing tool that curates
+    historical photographs from Meshok (meshok.net) and publishes them with
+    historical descriptions and source listing links to the owner's boards via
+    the official Pinterest API v5.
+  </p>
+  <h2>How it works</h2>
+  <ul>
+    <li>Authenticates the owner's account once using official OAuth 2.0 consent.</li>
+    <li>Publishes curated historical photos with captions and attribution links to the original Meshok listing.</li>
+    <li>Refreshes OAuth tokens automatically without storing passwords or browser cookies.</li>
+  </ul>
   <p>Contact: <a href="mailto:milordtime@gmail.com">milordtime@gmail.com</a></p>
-  <p><a href="./privacy.html">Privacy Policy</a></p>
+  <footer>
+    <a href="./privacy.html">Privacy Policy</a>
+  </footer>
 </body>
 </html>
